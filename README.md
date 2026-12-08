@@ -1,3 +1,4 @@
+
 # Electrochemical Cell Voltage Simulator
 
 ### Exploring the Relationship Between Gibbs Free Energy and Cell Potential
@@ -8,11 +9,11 @@ This project explores the thermodynamic relationship between Gibbs free-energy c
 
 The work is based on the thermodynamic relationship:
 
-\[
+$$
 \Delta G = -nFE_{\mathrm{cell}}
-\]
+$$
 
-where \(\Delta G\) is the Gibbs free-energy change per mole of reaction, \(n\) is the number of electrons transferred, \(F\) is the Faraday constant, and \(E_{\mathrm{cell}}\) is the reversible thermodynamic cell potential.
+where $\Delta G$ is the Gibbs free-energy change per mole of reaction, $n$ is the number of electrons transferred, $F$ is the Faraday constant, and $E_{\mathrm{cell}}$ is the reversible thermodynamic cell potential.
 
 The project combines a Python-based computational engine, numerical investigation, scientific visualisation and an interactive simulator called **ElectroVolt**.
 
@@ -20,21 +21,21 @@ The project combines a Python-based computational engine, numerical investigatio
 
 The cell potential is calculated using:
 
-\[
-E_{\mathrm{cell}}=-\frac{\Delta G}{nF}
-\]
+$$
+E_{\mathrm{cell}} = -\frac{\Delta G}{nF}
+$$
 
 The Faraday constant is taken as:
 
-\[
+$$
 F = 96485.33212\ \mathrm{C\,mol^{-1}}
-\]
+$$
 
 The sign of Gibbs free-energy change determines the thermodynamic direction of the reaction as written:
 
-- \(\Delta G < 0\): The forward reaction is thermodynamically favourable.
-- \(\Delta G = 0\): The system is at thermodynamic equilibrium.
-- \(\Delta G > 0\): The forward reaction is thermodynamically unfavourable.
+- $\Delta G < 0$: The forward reaction is thermodynamically favourable.
+- $\Delta G = 0$: The system is at thermodynamic equilibrium.
+- $\Delta G > 0$: The forward reaction is thermodynamically unfavourable.
 
 ## Project Objectives
 
@@ -46,21 +47,21 @@ The sign of Gibbs free-energy change determines the thermodynamic direction of t
 
 ## Computational Methodology
 
-The computational investigation examines Gibbs free-energy changes ranging from \(-300\) to \(+300\ \mathrm{kJ\,mol^{-1}}\).
+The computational investigation examines Gibbs free-energy changes ranging from $-300$ to $+300\ \mathrm{kJ\,mol^{-1}}$.
 
-The relationship between Gibbs free energy and cell potential is investigated for electron-transfer numbers of 1, 2, 3 and 4.
+The relationship between Gibbs free energy and cell potential is investigated for electron-transfer numbers of $1$, $2$, $3$, and $4$.
 
 Numerical linear regression is used to determine the voltage-energy gradient for each electron-transfer number. These gradients are compared with the theoretical relationship:
 
-\[
-\frac{\partial E_{\mathrm{cell}}}{\partial \Delta G}
-=
--\frac{1000}{nF}
-\]
 
-when Gibbs free energy is expressed in \(\mathrm{kJ\,mol^{-1}}\).
+$$
+\frac{\partial E_{\mathrm{cell}}}{\partial \Delta G} = -\frac{1000}{nF}
+$$
 
-## Key Results
+
+where Gibbs free energy is expressed in $\mathrm{kJ\,mol^{-1}}$.
+
+## Key Resultss
 
 The computational investigation demonstrates:
 
@@ -71,14 +72,14 @@ The computational investigation demonstrates:
 
 The calculated gradients are:
 
-| Electron-transfer number | Voltage-energy gradient (V/kJ mol⁻¹) |
+| Electron-transfer number ($n$) | Voltage-energy gradient (V/(kJ mol$^{-1}$)) |
 |---:|---:|
 | 1 | −0.010364 |
 | 2 | −0.005182 |
 | 3 | −0.003455 |
 | 4 | −0.002591 |
 
-The linear regression produced \(R^2 = 1.000000\) for each electron-transfer number, as expected from the linear relationship used to generate the computational dataset.
+The linear regression produced $R^2 = 1.000000$ for each electron-transfer number, as expected from the linear relationship used to generate the computational dataset.
 
 ## ElectroVolt: Interactive Simulator
 
@@ -102,23 +103,23 @@ The Daniell cell provides a reference for checking the computational implementat
 
 The overall reaction is:
 
-\[
-\mathrm{Zn(s)+Cu^{2+}(aq)\rightarrow Zn^{2+}(aq)+Cu(s)}
-\]
+$$
+\mathrm{Zn(s) + Cu^{2+}(aq) \rightarrow Zn^{2+}(aq) + Cu(s)}
+$$
 
 Using rounded standard reduction potentials:
 
-\[
-E^\circ_{\mathrm{cell}}=0.340-(-0.763)=1.103\ \mathrm{V}
-\]
+$$
+E^\circ_{\mathrm{cell}} = 0.340 - (-0.763) = 1.103\ \mathrm{V}
+$$
 
 The corresponding Gibbs free-energy change is approximately:
 
-\[
-\Delta G^\circ=-212.926\ \mathrm{kJ\,mol^{-1}}
-\]
+$$
+\Delta G^\circ = -212.926\ \mathrm{kJ\,mol^{-1}}
+$$
 
-For \(n=2\), the computational engine gives approximately \(1.1034\ \mathrm{V}\), consistent with the reference value within the precision of the rounded potentials.
+For $n = 2$, the computational engine gives approximately $1.1034\ \mathrm{V}$, consistent with the reference value within the precision of the rounded potentials.
 
 ## Project Structure
 
@@ -134,7 +135,7 @@ electrochemical-cell-voltage-simulator/
 │
 ├── notebooks/
 │   ├── electrochemical_voltage_simulator.ipynb
-│   └── interactive_voltage _simulator.ipynb
+│   └── interactive_voltage_simulator.ipynb
 │
 └── src/
     └── voltage_calculator.py
@@ -145,7 +146,7 @@ electrochemical-cell-voltage-simulator/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/electrochemical-cell-voltage-simulator.git
+git clone https://github.com/Hamphrey516/electrochemical-cell-voltage-simulator.git
 cd electrochemical-cell-voltage-simulator
 ```
 
@@ -164,7 +165,7 @@ jupyter notebook
 ### 4. Explore the notebooks
 
 - `electrochemical_voltage_simulator.ipynb` contains the scientific investigation and computational analysis.
-- `interactive_voltage _simulator.ipynb` contains the ElectroVolt interactive simulator.
+- `interactive_voltage_simulator.ipynb` contains the ElectroVolt interactive simulator.
 
 Run the simulator notebook cells in order.
 
@@ -193,8 +194,3 @@ The computational datasets used in the investigation are generated from the gove
 This project was developed to strengthen the computational understanding of electrochemical thermodynamics and explore the use of scientific programming in battery-related applications.
 
 It represents an initial step towards computational research in electrochemistry and battery materials.
-
----
-
-**Author:** Hamphrey Tumusiime  
-**Project Area:** Computational Materials Science and Electrochemistry
